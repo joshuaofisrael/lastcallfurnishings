@@ -1,78 +1,23 @@
 # Last Call Furnishings
 
-> Last Call Furnishings is an online clearance furniture curator. We pick clearance and last call bedroom, living, and dining pieces worth owning, sell them at the price listed on each product page with shipping included, and ship to addresses in the lower 48 US states and DC after payment. Checkout is by Stripe. If we cannot fulfill an order, we refund it in full.
+> Last Call Furnishings is an evergreen furniture-buying guide and deal-finder operated by Joshua Israel Ventures LLC. The site publishes original guides, free sizing and delivery tools, and a directory of major furniture retailers' clearance and outlet pages. Last Call Furnishings does not sell furniture, add a markup, or process payments. Purchases happen on the retailer's own site.
 
-All sales are made by Last Call Furnishings. Seller details are on the terms page.
+## Core pages
 
-## Hubs
+- [Home](https://lastcallfurnishings.com/): guides, tools, and clearance updates
+- [Buying guides](https://lastcallfurnishings.com/guides/)
+- [Free tools](https://lastcallfurnishings.com/tools/)
+- [Deal directory](https://lastcallfurnishings.com/deals/)
+- [Clearance updates](https://lastcallfurnishings.com/clearance-updates/)
+- [About](https://lastcallfurnishings.com/about)
+- [Editorial policy](https://lastcallfurnishings.com/editorial/)
+- [Privacy](https://lastcallfurnishings.com/privacy)
+- [Contact](https://lastcallfurnishings.com/contact/)
 
-- [Gift and furniture hubs](https://lastcallfurnishings.com/hubs/): Black Friday, Christmas, Hanukkah and furniture hubs in one place.
-- [Room Bundles](https://lastcallfurnishings.com/hubs/bundles): Our main offer: furniture bundles picked to go together, sold for one price with shipping included to the lower 48. Every bundle costs less than buying its pieces one at a time.
-- [Black Friday and Cyber Monday](https://lastcallfurnishings.com/hubs/black-friday-cyber-monday): Everything for Black Friday and Cyber Monday 2026 in one place: store start dates, our shipping included home gifts, and the toys people are hunting.
-- [Christmas Gifts](https://lastcallfurnishings.com/hubs/christmas-gifts): Christmas 2026 gift guides: matching pajamas and order by dates, white elephant gifts and ugly sweaters, printable swap rules, advent calendars and the Pokemon drop desk.
-- [Hanukkah Gifts](https://lastcallfurnishings.com/hubs/hanukkah-gifts): Hanukkah 2026 begins at sundown on Friday 4 December. Our eight nights gift guide and the home pieces that can arrive in time.
-- [Furniture](https://lastcallfurnishings.com/hubs/furniture): Our curated clearance furniture shop with shipping included, plus every sizing, buying and delivery guide.
+## New guides
 
-## Shop
-
-- [Shop all pieces](https://lastcallfurnishings.com/shop): every curated piece by category, with current prices and availability
-- [Black Friday home gifts 2026](https://lastcallfurnishings.com/black-friday): curated home gifts with shipping included; boxed pieces usually arrive 1 to 3 weeks after payment, so order early
-- [Black Friday 2026 start dates by store](https://lastcallfurnishings.com/early-black-friday-sales): early Black Friday sales calendar (BJ's, Lowe's, Costco, Home Depot, Target) with source and last checked date, and which stores (Walmart, Amazon) have not announced; information only, we earn nothing from these links
-- [Hanukkah 2026 gift guide](https://lastcallfurnishings.com/hanukkah): Hanukkah begins at sundown Friday 4 Dec 2026; eight nights gift planner, shipping cutoff table, and home gifts with shipping included
-- [Advent calendars 2026 stock tracker](https://lastcallfurnishings.com/advent-calendars): which 2026 advent calendars (LEGO, Sephora, Hot Wheels, beauty, food, pets) are in stock or sold out, with the retailer price and check time; plain retailer links, we do not sell these calendars
-- [White elephant gifts 2026 and ugly sweaters](https://lastcallfurnishings.com/white-elephant): white elephant gifts under $10, $20 and $25 and ugly or matching Christmas sweaters, brand store price and stock with check time; plain links, we earn nothing
-- [Printable white elephant rules](https://lastcallfurnishings.com/white-elephant-rules): free printable rules with Yankee swap and steal limit variations
-- [Pokemon 30th Celebration UPC and Delta Reign drop desk](https://lastcallfurnishings.com/pokemon-30th-delta-reign): release calendar for 6 Nov 2026, official retailer links, MSRP vs resale price table with check times, parents' gift guide and fake spotting tips; information only, we do not sell Pokemon products and earn nothing from these links
-- [Queen Spindle Platform Bed](https://lastcallfurnishings.com/queen-spindle-platform-bed): $999, beds. Mid century queen bed with a spindle headboard, curved lines, and a dark pecan finish on a solid pine frame.
-- [Queen Metal and Bamboo Platform Bed](https://lastcallfurnishings.com/queen-metal-bamboo-bed): $579, beds. Industrial queen platform bed: steel frame with a bamboo headboard and footboard on a slatted base.
-- [Full Upholstered Bed with USB](https://lastcallfurnishings.com/full-upholstered-usb-bed): $919, beds. Full size upholstered platform bed with diamond stitching, button tufting, and two USB ports built into the headboard.
-- [Wide 7 Drawer Dresser](https://lastcallfurnishings.com/wide-7-drawer-dresser): $1,569, dressers. Low, wide mid century dresser with seven soft close drawers, clean lines, and solid wood angled legs.
-- [Live Edge Rosewood Dining Table](https://lastcallfurnishings.com/live-edge-dining-table): $939, dining. Solid Indian rosewood dining table with naturally hewn live edges on a brass finish steel base. Seats six.
-- [Acacia Media Cabinet](https://lastcallfurnishings.com/acacia-media-cabinet): $989, TV stands. Low solid acacia media cabinet with painted mud cloth style drawer fronts and an open slot for devices.
-- [Bamboo Sheet Set, Queen](https://lastcallfurnishings.com/bf-bamboo-sheet-set-queen): $269, bedding. Cool, soft four piece queen sheet set made from bamboo viscose. Moisture wicking and temperature regulating.
-- [Solid Wood Platform Bed Frame, Full](https://lastcallfurnishings.com/bf-solid-wood-platform-bed-full): $419, beds. Rustic natural finish solid wood platform bed with wood slats. No box spring needed.
-- [Curved Metal Platform Bed Frame, Twin, Black](https://lastcallfurnishings.com/bf-curved-metal-platform-bed-twin): $389, beds. Black metal platform bed with a curved headboard and footboard and over 12 inches of under bed clearance.
-
-## Buying guides
-
-- [All buying guides](https://lastcallfurnishings.com/guides/): index of our furniture buying guides
-- [Will a loveseat or accent chair fit? Room and doorway guide](https://lastcallfurnishings.com/guides/accent-chair-loveseat-size-guide): Check a loveseat or accent chair fits your doorway and room: door clear width, 36 inch walkways, the coffee table gap, and a free fit calculator.
-- [What to expect with bedroom furniture freight](https://lastcallfurnishings.com/guides/bedroom-furniture-freight-delivery): What to expect when clearance bedroom furniture ships freight: timing, threshold delivery, measuring doorways, and being home for the drop.
-- [Bedroom furniture safety checklist](https://lastcallfurnishings.com/guides/bedroom-furniture-safety-checklist): Bedroom furniture safety checklist: anchoring dressers against tip-over, outlet and cord habits, and stable placement, with CPSC Anchor It! cites.
-- [Boucle furniture care: clean the loops without flattening them](https://lastcallfurnishings.com/guides/boucle-furniture-care): How to clean and care for boucle upholstery: vacuum loops gently, blot spills, read the care code, and what to avoid on cream boucle chairs and stools.
-- [Buying furniture online: a practical checklist](https://lastcallfurnishings.com/guides/buying-furniture-online-checklist): Checklist for buying furniture online: measure doorways, confirm the freight type, check payment and refund terms, and plan an outlet. FTC and CPSC cites.
-- [How to choose a clearance dresser](https://lastcallfurnishings.com/guides/clearance-dresser-buying-guide): How to choose a clearance dresser: tall vs wide, drawer count, footprint and depth, tip-over anchoring, freight timing, and online purchase checks.
-- [Clearance furniture glossary](https://lastcallfurnishings.com/guides/clearance-furniture-glossary): Plain-English clearance furniture glossary: freight, threshold delivery, tip-over anchoring, veneer, USB nightstands and power recliners, with cites.
-- [Coffee table and side table size: length, height, and spacing](https://lastcallfurnishings.com/guides/coffee-table-side-table-size-guide): Coffee table size rules: about 2/3 of sofa length, a 14 to 18 inch gap, height near the seat, 36 inch walkways, and side tables near arm height.
-- [Counter stool vs bar stool height: how to choose](https://lastcallfurnishings.com/guides/counter-stool-height-guide): Counter vs bar stool height: about 24 to 26 inch seats for 36 inch counters, 28 to 30 inch for 40 to 42 inch bars, plus knee clearance and overhang.
-- [What size dining table do I need?](https://lastcallfurnishings.com/guides/dining-table-size-guide): Fit a dining table to your room: NKBA chair clearances (32, 36 and 44 inches), 24 inches per diner, common room sizes, and a table size calculator.
-- [How to choose a full storage bed](https://lastcallfurnishings.com/guides/full-storage-bed-buying-guide): How to choose a full-size storage bed: platform vs box spring, drawer clearance, room fit, weight rating, and US freight delivery timing.
-- [Furniture returns: what to expect](https://lastcallfurnishings.com/guides/furniture-returns-what-to-expect): What to expect on furniture returns and refunds when buying clearance pieces online: delays, damage claims, preference returns and FTC shipping rules.
-- [Hottest toys of 2026: where each one is in stock right now](https://lastcallfurnishings.com/guides/hottest-toys-2026): The toys on every 2026 list from Target, Amazon and The Toy Insider, with live prices, stock status and shipping cutoffs for Christmas.
-- [How to measure for a recliner](https://lastcallfurnishings.com/guides/how-to-measure-for-a-recliner): Measure doorways, wall clearance, open length, seat height, and the freight path before you buy a clearance recliner — with FTC, ESFI, and CPSC cites.
-- [How we curate clearance furniture](https://lastcallfurnishings.com/guides/how-we-curate-clearance-furniture): How a clearance furniture curator picks bedroom pieces worth buying: what we look for, freight reality, and full refund if we cannot fulfill.
-- [Nightstand height guide: match the top to your mattress](https://lastcallfurnishings.com/guides/nightstand-height-guide): How tall should a nightstand be? Match the top within about 2 to 4 inches of the mattress surface, measure platform vs box-spring beds, and compare our live clearance nightstands.
-- [How high to hang a pendant light: pendants, flush mounts, and hardwired fixtures](https://lastcallfurnishings.com/guides/pendant-light-height-hardwired-fixture-guide): Hang a pendant about 30 to 36 inches above a table or island. When a flush mount fits better, what hardwired and dry location mean, and bulb lumens.
-- [How to choose a power recliner](https://lastcallfurnishings.com/guides/power-recliner-buying-guide): How to buy a clearance power recliner: wall clearance, outlet and cord needs, motor and headrest features, fabric, freight size and doorway checks.
-- [Power recliner vs manual recliner](https://lastcallfurnishings.com/guides/power-recliner-vs-manual): Power vs manual recliner: wall clearance, outlet and cord needs, ownership costs, fabric, freight size, and which one suits you. With cited sources.
-- [How to choose a queen platform bed](https://lastcallfurnishings.com/guides/queen-platform-bed-buying-guide): How to choose a queen platform bed: mattress fit, slats and center support, wood vs spindle vs metal frames, under-bed clearance, and freight timing.
-- [How to place a low storage cabinet](https://lastcallfurnishings.com/guides/storage-cabinet-placement-guide): How to place a low storage or accent cabinet: wall run, depth, door swing and walkway clearance, tip-over anchoring, weight limits and cord access.
-- [What size TV stand do I need?](https://lastcallfurnishings.com/guides/tv-stand-size-guide): Match a TV stand to your TV: widths for 43 to 85 inch sets, a calculator for overhang and screen center height, weight limits, and anchoring.
-- [How to choose a USB nightstand](https://lastcallfurnishings.com/guides/usb-nightstand-buying-guide): How to choose a USB nightstand: outlet placement, size next to the bed, oak veneer care, and what US freight delivery usually takes.
-- [USB nightstand vs traditional nightstand](https://lastcallfurnishings.com/guides/usb-nightstand-vs-traditional): USB-powered nightstand vs traditional bedside table: outlets, cord clutter, size, and when a clearance USB nightstand is worth the buy.
-- [Wall shelf mounting and load guide: studs, anchors, and weight limits](https://lastcallfurnishings.com/guides/wall-shelf-mounting-load-guide): Mount a wall shelf so it holds: find studs (often 16 inches apart), when drywall anchors are not enough, reading load ratings, and anchoring near kids.
-
-## Policies
-
-- [Shipping](https://lastcallfurnishings.com/shipping): How clearance furniture freight works: typical 2–4 week US delivery, threshold drop-off, and full refund if we cannot fulfill. Last Call Furnishings.
-- [Returns and refunds](https://lastcallfurnishings.com/returns): Returns and refunds for clearance furniture: damage claims within 3 days, preference returns case-by-case, full refund if we cannot fulfill.
-- [About us](https://lastcallfurnishings.com/about): Last Call Furnishings is a clearance curator for bedroom, living, and dining furniture. We pick last-call finds, sell at our price, and freight to US addresses.
-- [Contact](https://lastcallfurnishings.com/contact/): Contact Last Call Furnishings. We reply by email.
-- [Privacy policy](https://lastcallfurnishings.com/privacy): Privacy policy for lastcallfurnishings.com: what Stripe checkout, our contact form and Cloudflare Web Analytics collect, and how to reach us.
-- [Terms of use and sale](https://lastcallfurnishings.com/terms): Terms of use and sale for lastcallfurnishings.com: prices, shipping to the lower 48 and DC, full refund if we cannot fulfill, liability, Florida law.
-- [Disclaimer](https://lastcallfurnishings.com/disclaimer): Disclaimer for lastcallfurnishings.com: dimensions and colors may vary, guides are general information only, and there are no affiliate links.
-
-## Room bundles
-Our main offer: pieces picked to go together, one checkout, shipping included to the lower 48. See https://lastcallfurnishings.com/bundles/
-- [Queen Bed and Bamboo Sheets Bundle](https://lastcallfurnishings.com/bundles/queen-bed-and-bamboo-sheets): $719 for Queen Metal and Bamboo Platform Bed, Bamboo Sheet Set, Queen. A steel and bamboo queen platform bed with matching bamboo queen sheets. A simple new apartment or moving gift.
-<!-- /bundles -->
+- [Solid wood vs veneer and MDF](https://lastcallfurnishings.com/guides/solid-wood-vs-veneer-mdf)
+- [Furniture clearance calendar](https://lastcallfurnishings.com/guides/furniture-clearance-calendar)
+- [Measure the delivery path](https://lastcallfurnishings.com/guides/measure-delivery-path)
+- [Room clearance sizing](https://lastcallfurnishings.com/guides/room-clearance-sizing)
+- [Upholstery durability](https://lastcallfurnishings.com/guides/upholstery-durability-guide)

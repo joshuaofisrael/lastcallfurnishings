@@ -1,5 +1,5 @@
 {
   "version": 1,
   "include": ["/*"],
-  "exclude": ["/img/*", "/styles.css", "/checkout.js"]
+  "exclude": ["/img/*", "/styles.css", "/clearance-updates.js", "/clearance-updates.json"]
 }

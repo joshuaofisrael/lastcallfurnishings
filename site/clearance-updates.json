@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-22",
+  "refresh_notes": "Recurring updates should edit this file only. Keep last_verified as an ISO date. Do not invent SKU prices. Describe the live clearance or sale section, the category, and the markdown range observed on that date. Purchases happen on the retailer site.",
+  "disclaimer": "Last Call Furnishings does not sell furniture, take payment, or add a markup. Each link goes to the retailer's own clearance, outlet, or sale page. Confirm price, stock, delivery, and return terms on that site before you buy.",
+  "updates": [
+    {
+      "id": "ikea-last-chance",
+      "retailer": "IKEA",
+      "category": "Last Chance furniture and home",
+      "availability": "The US Last Chance page is live and lists furniture plus accessories while supplies last. On the check date it included discontinued seating such as SLATORP sofas and sectionals, plus bedroom sets. IKEA's separate Limited Time Offers page reported no limited-time offers that day.",
+      "markdown_range": "Observed furniture markdowns around 27% off on Last Chance sofas and sectionals; accessory clearance on the same page ran deeper, often 20% to 60%. Confirm the current tag on IKEA.",
+      "url": "https://www.ikea.com/us/en/cat/last-chance/",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked ikea.com/us/en/cat/last-chance/ and ikea.com/us/en/offers/limited-time-offers/."
+    },
+    {
+      "id": "article-sale",
+      "retailer": "Article",
+      "category": "Sale and Last Chance furniture",
+      "availability": "Article's sale page is live with Last Chance seating, beds, lounge chairs, and storage, plus smaller sale cuts on some dining and bedroom sets.",
+      "markdown_range": "Last Chance pieces on the check date showed large cuts from original prices; some sale tags were modest. Confirm each listing on Article.",
+      "url": "https://www.article.com/c/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked article.com/c/sale after article.com/sale redirected there."
+    },
+    {
+      "id": "castlery-sale",
+      "retailer": "Castlery",
+      "category": "Year-end sale and clearance",
+      "availability": "Castlery's US sale page is live and mixes Year End Sale sets with pieces tagged Sale or Clearance, including sofas, sectionals, and beds.",
+      "markdown_range": "Clearance beds and some seating showed deeper cuts than set-price sale tags. Confirm current prices on Castlery.",
+      "url": "https://www.castlery.com/us/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked castlery.com/us/sale."
+    },
+    {
+      "id": "crate-barrel-furniture-clearance",
+      "retailer": "Crate & Barrel",
+      "category": "Furniture clearance",
+      "availability": "The furniture clearance page is live with beds, dining tables, desks, chairs, and storage. Many listings are marked Final Sale.",
+      "markdown_range": "Crate & Barrel's clearance hub advertised furniture up to 50% off on the check date. Individual pieces varied. Confirm price and return terms on Crate & Barrel.",
+      "url": "https://www.crateandbarrel.com/sale/clearance-furniture/1",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked crateandbarrel.com/sale/clearance-furniture/1 and the broader new-clearance hub."
+    },
+    {
+      "id": "cb2-furniture-clearance",
+      "retailer": "CB2",
+      "category": "Furniture clearance",
+      "availability": "CB2's furniture clearance page is live with sofas, dining tables, chairs, and beds. Many items are marked Final Sale.",
+      "markdown_range": "The page title advertised up to 60% off clearance furniture on the check date. Confirm each listing on CB2.",
+      "url": "https://www.cb2.com/sale/furniture/1",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked cb2.com/sale/furniture/1 and cb2.com/sale/clearance-sale/."
+    },
+    {
+      "id": "west-elm-furniture-sale",
+      "retailer": "West Elm",
+      "category": "Furniture sale and clearance",
+      "availability": "West Elm's furniture sale and clearance furniture pages are published on westelm.com. Inventory and markdowns change often.",
+      "markdown_range": "Sale furniture listings showed limited-time offers below regular prices on the check date. Confirm current tags on West Elm.",
+      "url": "https://www.westelm.com/shop/sale/sale-furniture/",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Confirmed official sale and clearance URLs via West Elm's published sale pages."
+    },
+    {
+      "id": "pottery-barn-clearance",
+      "retailer": "Pottery Barn",
+      "category": "Clearance and furniture sale",
+      "availability": "Pottery Barn publishes a shop-all clearance hub plus a furniture sale page covering sofas, beds, dressers, and dining.",
+      "markdown_range": "The sale hub advertised up to 60% off on the check date, with some clearance furniture tagged well below regular price. Confirm on Pottery Barn.",
+      "url": "https://www.potterybarn.com/shop/sale/shop-all-clearance/",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Confirmed potterybarn.com/shop/sale/shop-all-clearance/ and potterybarn.com/shop/sale/sale-furniture/."
+    },
+    {
+      "id": "wayfair-clearance",
+      "retailer": "Wayfair",
+      "category": "Clearance, closeout, and daily sales",
+      "availability": "Wayfair's clearance, furniture sale, daily sales, and closeout pages are live. Selection is marketplace-wide and changes through the day.",
+      "markdown_range": "Daily sales and furniture sale pages showed a wide spread, from small flash cuts to deep closeout markdowns. Confirm the listing, seller, and delivery window on Wayfair.",
+      "url": "https://www.wayfair.com/deals/clearance",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked Wayfair clearance, furniture sale, daily sales, and closeout URLs."
+    },
+    {
+      "id": "rooms-to-go-outlet",
+      "retailer": "Rooms To Go",
+      "category": "Outlet and last chance",
+      "availability": "Rooms To Go publishes an Outlet hub for clearance, floor samples, scratch-and-dent, and overstock, plus a Last Chance sale page. Outlet store stock varies by location.",
+      "markdown_range": "The outlet page described savings up to 70% on clearance, floor models, and overstock. Last Chance listings showed sale prices below original prices. Confirm on Rooms To Go.",
+      "url": "https://www.roomstogo.com/outlet",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked roomstogo.com/outlet and roomstogo.com/sales/last-chance."
+    },
+    {
+      "id": "ashley-clearance",
+      "retailer": "Ashley",
+      "category": "Clearance furniture and outlet",
+      "availability": "Ashley publishes an online clearance furniture page and a separate outlet section for closeouts, overstock, and discontinued merchandise.",
+      "markdown_range": "Ashley's clearance FAQ describes markdowns that commonly run about 30% to 70% off regular prices, depending on the piece. Confirm on Ashley.",
+      "url": "https://www.ashleyfurniture.com/c/clearance-furniture/",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked ashleyfurniture.com/c/clearance-furniture/ and ashleyfurniture.com/c/outlet/."
+    },
+    {
+      "id": "bobs-clearance",
+      "retailer": "Bob's Discount Furniture",
+      "category": "Clearance and outlet",
+      "availability": "Bob's publishes a clearance page and an outlet hub covering living room, dining, bedroom, and other categories. Stock and delivery windows vary.",
+      "markdown_range": "Clearance listings on the check date showed marked-down prices against original prices across seating, beds, and small furniture. Confirm on Bob's.",
+      "url": "https://www.mybobs.com/c/clearance",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked mybobs.com/c/clearance and mybobs.com/outlet."
+    },
+    {
+      "id": "havertys-sale",
+      "retailer": "Havertys",
+      "category": "Sale and clearance centers",
+      "availability": "Havertys' sale page is live with marked-down living, dining, bedroom, and decor. Separate Clearance Centers sell inventory being cleared from stores, with savings advertised up to 50%.",
+      "markdown_range": "Online sale tags varied by piece. Clearance Centers advertise up to 50% off. Confirm local stock with the store.",
+      "url": "https://www.havertys.com/products/category-page/clearance",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked havertys.com sale page and clearance-center locator."
+    },
+    {
+      "id": "rh-year-end-sale",
+      "retailer": "RH",
+      "category": "Year-end sale",
+      "availability": "RH's sale page is live and promotes a year-end sale. Member pricing applies on eligible furniture, lighting, linens, rugs, decor, and outdoor.",
+      "markdown_range": "The sale page advertised RH Members save 40% to 60% on eligible categories. Confirm membership terms and exclusions on RH.",
+      "url": "https://rh.com/us/en/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked rh.com/us/en/sale."
+    },
+    {
+      "id": "dwr-year-end-sale",
+      "retailer": "Design Within Reach",
+      "category": "Year-end sale and markdowns",
+      "availability": "DWR's sale page is live with a year-end sale and markdowns across chairs, tables, beds, sofas, and storage. DWR also lists outlet studios separately.",
+      "markdown_range": "The sale page advertised up to 50% off select styles and markdowns up to 60% or 70% on some pieces. Confirm on DWR.",
+      "url": "https://www.dwr.com/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked dwr.com/sale."
+    },
+    {
+      "id": "world-market-sale",
+      "retailer": "World Market",
+      "category": "Sale furniture and home",
+      "availability": "World Market's sale section is live. Furniture and decor markdowns rotate with seasonal inventory.",
+      "markdown_range": "Sale tags vary by category. Confirm current furniture markdowns on World Market.",
+      "url": "https://www.worldmarket.com/c/sale/",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked worldmarket.com/c/sale/ after the older category URL redirected."
+    },
+    {
+      "id": "raymour-flanigan-sale",
+      "retailer": "Raymour & Flanigan",
+      "category": "Sale furniture",
+      "availability": "Raymour & Flanigan's sale page is live. Regional delivery and floor-model availability depend on the store.",
+      "markdown_range": "Sale pricing varies by collection and location. Confirm on Raymour & Flanigan.",
+      "url": "https://www.raymourflanigan.com/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked raymourflanigan.com/sale."
+    },
+    {
+      "id": "bassett-sale",
+      "retailer": "Bassett",
+      "category": "Sale furniture",
+      "availability": "Bassett's sale page is live. Custom upholstery lead times still apply on many made-to-order pieces.",
+      "markdown_range": "Sale tags vary by collection. Confirm fabric, lead time, and price on Bassett.",
+      "url": "https://www.bassettfurniture.com/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked bassettfurniture.com/sale."
+    },
+    {
+      "id": "interior-define-sale",
+      "retailer": "Interior Define",
+      "category": "Sale upholstery",
+      "availability": "Interior Define's sale page is live for customizable sofas and seating. Made-to-order timing still applies.",
+      "markdown_range": "Sale pricing varies by silhouette and fabric. Confirm on Interior Define.",
+      "url": "https://www.interiordefine.com/sale",
+      "last_verified": "2026-12-22",
+      "verification_notes": "Checked interiordefine.com/sale."
+    }
+  ]
+}
