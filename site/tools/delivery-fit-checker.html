@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doorway and Hallway Delivery Fit Checker | Last Call Furnishings</title>
+<meta name="description" content="Free client-side checker for furniture delivery fit through doors, hallways, stair landings, and elevator cabs.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Last Call Furnishings">
+<meta property="og:title" content="Doorway and Hallway Delivery Fit Checker | Last Call Furnishings">
+<meta property="og:description" content="Free client-side checker for furniture delivery fit through doors, hallways, stair landings, and elevator cabs.">
+<meta property="og:url" content="https://lastcallfurnishings.com/tools/delivery-fit-checker">
+<meta property="og:image" content="https://lastcallfurnishings.com/img/live-edge-dining-table.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Doorway and Hallway Delivery Fit Checker | Last Call Furnishings">
+<meta name="twitter:description" content="Free client-side checker for furniture delivery fit through doors, hallways, stair landings, and elevator cabs.">
+<meta name="twitter:image" content="https://lastcallfurnishings.com/img/live-edge-dining-table.jpg">
+<link rel="canonical" href="https://lastcallfurnishings.com/tools/delivery-fit-checker">
+<link rel="stylesheet" href="/styles.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HP5ZX5CRZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HP5ZX5CRZ7');
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Last Call Furnishings</a>
+  <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
+  <label for="navtoggle" class="navbtn" aria-hidden="true">Menu</label>
+  <nav aria-label="Main">
+    <a href="/guides/">Guides</a>
+    <a href="/tools/">Tools</a>
+    <a href="/deals/">Deal directory</a>
+    <a href="/clearance-updates/">Clearance updates</a>
+    <a href="/about">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+<main class="page">
+  <p class="fine"><a href="/tools/">Tools</a> / Delivery fit</p>
+  <h1>Doorway and hallway delivery fit checker</h1>
+  <p>Enter the packed or assembled size that has to travel, then the tightest door, hall, stair landing, and elevator measurements. The checker tests whether any orientation of the box can pass each opening. Read <a href="/guides/measure-delivery-path">how to measure the delivery path</a> first.</p>
+  <div class="calc">
+    <label>Piece length (inches) <input id="pl" type="number" min="1" step="0.1" value="86"></label>
+    <label>Piece depth (inches) <input id="pd" type="number" min="1" step="0.1" value="38"></label>
+    <label>Piece height (inches) <input id="ph" type="number" min="1" step="0.1" value="36"></label>
+    <label>Door clear width (inches) <input id="dw" type="number" min="1" step="0.1" value="32"></label>
+    <label>Door height (inches) <input id="dh" type="number" min="1" step="0.1" value="80"></label>
+    <label>Hallway width (inches) <input id="hw" type="number" min="1" step="0.1" value="36"></label>
+    <label>Stair or landing width (inches) <input id="sw" type="number" min="1" step="0.1" value="36"></label>
+    <label>Elevator door width (inches) <input id="ew" type="number" min="0" step="0.1" value="36"></label>
+    <label>Elevator cab depth (inches) <input id="ed" type="number" min="0" step="0.1" value="54"></label>
+    <label>Elevator cab height (inches) <input id="eh" type="number" min="0" step="0.1" value="84"></label>
+    <button class="btn" type="button" id="run">Check the path</button>
+    <output id="out" aria-live="polite"></output>
+  </div>
+  <p>This tool runs in your browser. Soft cushions can compress; this checker treats the size you enter as rigid.</p>
+</main>
+
+<footer>
+  <p class="footer-legal">© 2026 Joshua Israel Ventures LLC. All rights reserved. Last Call Furnishings is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>
+  <p class="footer-links">
+    <a href="/about">About</a>
+    <a href="/editorial/">Editorial policy</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/contact/">Contact</a>
+    <a href="/terms">Terms</a>
+    <a href="/disclaimer">Disclaimer</a>
+    <a href="/image-policy/">Image policy</a>
+  </p>
+  <p class="footer-links">
+    <a href="/guides/">Guides</a>
+    <a href="/tools/">Tools</a>
+    <a href="/deals/">Deal directory</a>
+    <a href="/clearance-updates/">Clearance updates</a>
+  </p>
+  <p>Last Call Furnishings does not sell furniture or process payments. Purchases happen on the retailer's own site. Email <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p>
+</footer>
+<script>
+(function(){
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?null:v}
+  function fitsOpening(dims, openW, openH){
+    var perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+    for(var i=0;i<perms.length;i++){
+      var a=dims[perms[i][0]], b=dims[perms[i][1]], c=dims[perms[i][2]];
+      if(a<=openW && b<=openH) return {ok:true, across:a, up:b, through:c};
+      if(b<=openW && a<=openH) return {ok:true, across:b, up:a, through:c};
+    }
+    return {ok:false};
+  }
+  function run(){
+    var dims=[n("pl"),n("pd"),n("ph")], out=document.getElementById("out");
+    if(dims.some(function(x){return !x})){out.textContent="Enter the piece length, depth, and height.";return}
+    var lines=[];
+    var door=fitsOpening(dims, n("dw"), n("dh"));
+    lines.push(door.ok ? "Door: a rigid orientation fits ("+door.across+" in across, "+door.up+" in up)." : "Door: no rigid orientation fits this clear width and height.");
+    var hall=n("hw");
+    if(hall){
+      var hallOk=dims.some(function(x){return x<=hall}) && Math.min.apply(null,dims)<=hall;
+      var smallest=Math.min.apply(null,dims);
+      lines.push(smallest<=hall ? "Hallway: the smallest dimension is "+smallest+" in, within the "+hall+" in hall if you can carry it that way." : "Hallway: even the smallest dimension is wider than the hall.");
+    }
+    var stair=n("sw");
+    if(stair){
+      var smin=Math.min.apply(null,dims);
+      lines.push(smin<=stair ? "Stairs or landing: smallest dimension "+smin+" in can pass a "+stair+" in width, but confirm landing depth for the long side." : "Stairs or landing: the piece is wider than the measured width in every orientation.");
+    }
+    var ew=n("ew"), ed=n("ed"), eh=n("eh");
+    if(ew&&ed&&eh){
+      var elevDoor=fitsOpening(dims, ew, eh);
+      var cab = (dims[0]<=ed && dims[1]<=ew && dims[2]<=eh) || (dims[0]<=ew && dims[1]<=ed && dims[2]<=eh) || (dims[0]<=ed && dims[2]<=ew && dims[1]<=eh) || (dims[1]<=ed && dims[2]<=ew && dims[0]<=eh) || (dims[2]<=ed && dims[0]<=ew && dims[1]<=eh) || (dims[1]<=ed && dims[0]<=ew && dims[2]<=eh);
+      lines.push(elevDoor.ok ? "Elevator door: a rigid orientation fits." : "Elevator door: no rigid orientation fits.");
+      lines.push(cab ? "Elevator cab: the piece can occupy the cab in at least one orientation." : "Elevator cab: the piece does not fit the cab dimensions entered.");
+    }
+    out.textContent=lines.join("\n");
+  }
+  document.getElementById("run").addEventListener("click", run);
+  run();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f1d7c761cb7543a5a2db3cdfc79de549"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

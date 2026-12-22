@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room and Furniture Clearance Sizing Calculator | Last Call Furnishings</title>
+<meta name="description" content="Free client-side calculator for leftover walkway around a sofa, bed, or dining table. Enter room and furniture sizes in inches.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Last Call Furnishings">
+<meta property="og:title" content="Room and Furniture Clearance Sizing Calculator | Last Call Furnishings">
+<meta property="og:description" content="Free client-side calculator for leftover walkway around a sofa, bed, or dining table. Enter room and furniture sizes in inches.">
+<meta property="og:url" content="https://lastcallfurnishings.com/tools/room-clearance-calculator">
+<meta property="og:image" content="https://lastcallfurnishings.com/img/live-edge-dining-table.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Room and Furniture Clearance Sizing Calculator | Last Call Furnishings">
+<meta name="twitter:description" content="Free client-side calculator for leftover walkway around a sofa, bed, or dining table. Enter room and furniture sizes in inches.">
+<meta name="twitter:image" content="https://lastcallfurnishings.com/img/live-edge-dining-table.jpg">
+<link rel="canonical" href="https://lastcallfurnishings.com/tools/room-clearance-calculator">
+<link rel="stylesheet" href="/styles.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HP5ZX5CRZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HP5ZX5CRZ7');
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Last Call Furnishings</a>
+  <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
+  <label for="navtoggle" class="navbtn" aria-hidden="true">Menu</label>
+  <nav aria-label="Main">
+    <a href="/guides/">Guides</a>
+    <a href="/tools/">Tools</a>
+    <a href="/deals/">Deal directory</a>
+    <a href="/clearance-updates/">Clearance updates</a>
+    <a href="/about">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+<main class="page">
+  <p class="fine"><a href="/tools/">Tools</a> / Room clearance</p>
+  <h1>Room and furniture clearance sizing calculator</h1>
+  <p>Enter the room and the furniture footprint in inches. The calculator subtracts the piece from the room and reports leftover clearance on each pair of sides. It assumes the furniture is centered. It does not know about doors, radiators, or a chaise that sticks out. Read the <a href="/guides/room-clearance-sizing">room clearance guide</a> for the planning numbers.</p>
+  <div class="calc">
+    <label>Room length (inches) <input id="rl" type="number" min="1" step="0.1" value="144"></label>
+    <label>Room width (inches) <input id="rw" type="number" min="1" step="0.1" value="120"></label>
+    <label>Furniture length (inches) <input id="fl" type="number" min="1" step="0.1" value="84"></label>
+    <label>Furniture depth (inches) <input id="fd" type="number" min="1" step="0.1" value="38"></label>
+    <label>Walkway you want on the long sides (inches) <input id="need" type="number" min="0" step="0.1" value="36"></label>
+    <button class="btn" type="button" id="run">Calculate clearance</button>
+    <output id="out" aria-live="polite"></output>
+  </div>
+  <p>This tool runs in your browser. Nothing is uploaded.</p>
+</main>
+
+<footer>
+  <p class="footer-legal">© 2026 Joshua Israel Ventures LLC. All rights reserved. Last Call Furnishings is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>
+  <p class="footer-links">
+    <a href="/about">About</a>
+    <a href="/editorial/">Editorial policy</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/contact/">Contact</a>
+    <a href="/terms">Terms</a>
+    <a href="/disclaimer">Disclaimer</a>
+    <a href="/image-policy/">Image policy</a>
+  </p>
+  <p class="footer-links">
+    <a href="/guides/">Guides</a>
+    <a href="/tools/">Tools</a>
+    <a href="/deals/">Deal directory</a>
+    <a href="/clearance-updates/">Clearance updates</a>
+  </p>
+  <p>Last Call Furnishings does not sell furniture or process payments. Purchases happen on the retailer's own site. Email <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p>
+</footer>
+<script>
+(function(){
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?null:v}
+  function run(){
+    var rl=n("rl"), rw=n("rw"), fl=n("fl"), fd=n("fd"), need=n("need")||0, out=document.getElementById("out");
+    if(!(rl&&rw&&fl&&fd)){out.textContent="Enter room and furniture sizes.";return}
+    var leftL=rl-fl, leftW=rw-fd;
+    var sideL=leftL/2, sideW=leftW/2;
+    var lines=[];
+    lines.push("Leftover along room length: "+leftL.toFixed(1)+" in ("+sideL.toFixed(1)+" in each end if centered).");
+    lines.push("Leftover along room width: "+leftW.toFixed(1)+" in ("+sideW.toFixed(1)+" in each side if centered).");
+    if(leftL<0||leftW<0){lines.push("The furniture footprint is larger than the room in at least one direction.")}
+    else if(sideL<need||sideW<need){lines.push("Centered placement does not leave the "+need+" in walkway you asked for on every side.")}
+    else{lines.push("Centered placement leaves at least "+need+" in on each side.")}
+    out.textContent=lines.join("\n");
+  }
+  document.getElementById("run").addEventListener("click", run);
+  run();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f1d7c761cb7543a5a2db3cdfc79de549"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
