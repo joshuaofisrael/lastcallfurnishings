@@ -1,10 +1,16 @@
 # lastcallfurnishings.com
 
-Current live source of https://lastcallfurnishings.com (Cloudflare Pages project `last-call-furnishings`), snapshotted 21 Dec 2026.
+Source for the evergreen furniture buying-guide and deal-finder at https://lastcallfurnishings.com, operated by Joshua Israel Ventures LLC.
 
 - `site/` holds the static site (plain HTML/CSS/JS).
-- `functions/` holds Pages Functions: `_middleware.js` (www to apex 301) and `api/buy-click.js` (buy-click notice endpoint).
+- `functions/_middleware.js` 301s www to the apex host.
 - `wrangler.toml` sets `pages_build_output_dir = "site"`.
-- Deploy from the repo root:
-  `npx wrangler pages deploy --project-name last-call-furnishings --branch main`
-- Note: on the box, /workspace/dropship/scripts/deploy.sh regenerates parts of site/ with several Python scripts before deploying. Those scripts are not in this repo, so edit `site/` directly here.
+- Clearance notes live in `site/clearance-updates.json`. Refresh that file when retailer pages are rechecked. Do not invent SKU prices.
+
+Last Call Furnishings does not sell furniture, add a markup, or take payment. Purchases happen on the retailer's own site.
+
+Deploy from the repo root:
+
+```
+npx wrangler pages deploy --project-name last-call-furnishings --branch main
+```
