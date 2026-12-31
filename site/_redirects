@@ -1,1 +1,22 @@
+# Forced 301s: thin shopping/seasonal pages → dimension lookups (rebrand)
+# Format: from to status!
+/guides/usb-nightstand-buying-guide /guides/nightstand-height-guide 301!
+/guides/usb-nightstand-vs-traditional /guides/nightstand-height-guide 301!
+/guides/full-storage-bed-buying-guide /guides/full-bed-frame-dimensions 301!
+/guides/queen-platform-bed-buying-guide /guides/queen-bed-frame-dimensions 301!
+/guides/clearance-dresser-buying-guide /guides/dresser-dimensions 301!
+/guides/power-recliner-buying-guide /guides/how-to-measure-for-a-recliner 301!
+/guides/power-recliner-vs-manual /guides/how-to-measure-for-a-recliner 301!
+/guides/how-we-curate-clearance-furniture /about 301!
+/guides/hottest-toys-2026 /guides/ 301!
+/guides/boucle-furniture-care /guides/accent-chair-loveseat-size-guide 301!
+/pokemon-30th-delta-reign / 301!
+/white-elephant /guides/ 301!
+/white-elephant-rules /guides/ 301!
+/cozy-gifts-under-50 /guides/ 301!
+/matching-family-christmas-pajamas /christmas-pajama-order-by-dates 301!
+/hanukkah /guides/ 301!
+/hubs/christmas-gifts /guides/ 301!
+/hubs/hanukkah-gifts /guides/ 301!
+/hubs/bundles /bundles/ 301!
 /google4e121eec3fdeca39.html /google4e121eec3fdeca39 200
