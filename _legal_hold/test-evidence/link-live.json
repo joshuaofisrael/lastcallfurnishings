@@ -1,0 +1,202 @@
+{
+  "livePages": [
+    {
+      "u": "https://lastcallfurnishings.com/guides/wall-shelf-mounting-load-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/tv-stand-size-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/pendant-light-height-hardwired-fixture-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/privacy",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/terms",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/disclaimer",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/image-policy/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/bedroom-furniture-safety-checklist",
+      "status": 200
+    },
+    {
+      "u": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov",
+      "status": 200
+    }
+  ],
+  "mappedFromHeldGuide": [
+    {
+      "u": "https://lastcallfurnishings.com/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/bundles/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/hubs/black-friday-cyber-monday",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/hubs/christmas-gifts",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/hubs/hanukkah-gifts",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/hubs/furniture",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/how-it-works/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/shop",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/about",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/contact/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/bedroom-furniture-safety-checklist",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/bf-modular-floating-wall-shelf",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/bf-three-tier-wall-shelf",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/disclaimer",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/tv-stand-size-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/pendant-light-height-hardwired-fixture-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/reserved",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/accent-chair-loveseat-size-guide",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/bedroom-furniture-freight-delivery",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/boucle-furniture-care",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/guides/buying-furniture-online-checklist",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/terms",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/privacy",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/editorial/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/image-policy/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/shipping",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/returns",
+      "status": 200
+    }
+  ],
+  "brokenMapped": [],
+  "consentBoxes": {
+    "accept": {
+      "w": 90.15625,
+      "h": 34,
+      "text": "Accept"
+    },
+    "reject": {
+      "w": 87.8125,
+      "h": 34,
+      "text": "Reject"
+    },
+    "settings": true
+  },
+  "liveLegal": [
+    {
+      "u": "https://lastcallfurnishings.com/privacy",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/terms",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/disclaimer",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/image-policy/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/editorial/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/contact/",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/returns",
+      "status": 200
+    },
+    {
+      "u": "https://lastcallfurnishings.com/shipping",
+      "status": 200
+    }
+  ]
+}
