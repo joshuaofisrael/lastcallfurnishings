@@ -1,0 +1,770 @@
+{
+  "generatedAt": "2027-01-01T02:37:59.950Z",
+  "consent": [
+    {
+      "label": "local-US-before-reject-withdraw-accept",
+      "url": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpc": false,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {}
+      },
+      "afterReject": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {
+          "lcf_consent_v1": "rejected"
+        }
+      },
+      "afterWithdraw": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {}
+      },
+      "afterAccept": {
+        "trackingRequests": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": [
+          "_ga",
+          "_ga_HP5ZX5CRZ7"
+        ],
+        "localStorage": {
+          "lcf_consent_v1": "accepted"
+        }
+      },
+      "controls": {
+        "accept": {
+          "text": "Accept",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "reject": {
+          "text": "Reject",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cookieSettings": true
+      }
+    },
+    {
+      "label": "local-EEA-like-before-reject",
+      "url": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "gpc": false,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {}
+      },
+      "afterReject": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {
+          "lcf_consent_v1": "rejected"
+        }
+      },
+      "controls": {
+        "accept": {
+          "text": "Accept",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "reject": {
+          "text": "Reject",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cookieSettings": true
+      }
+    },
+    {
+      "label": "local-US-GPC-header-plus-navigator",
+      "url": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpc": true,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {
+          "lcf_consent_v1": "rejected"
+        }
+      },
+      "controls": {
+        "accept": {
+          "text": "Accept",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "reject": {
+          "text": "Reject",
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cookieSettings": true
+      }
+    },
+    {
+      "label": "local-US-Sec-GPC-header-only-no-middleware",
+      "url": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpc": true,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [],
+        "cookies": [],
+        "localStorage": {}
+      },
+      "controls": {
+        "accept": {
+          "text": "Accept",
+          "w": 90,
+          "h": 34,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "reject": {
+          "text": "Reject",
+          "w": 88,
+          "h": 34,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cookieSettings": true
+      }
+    },
+    {
+      "label": "live-US-before-only",
+      "url": "https://lastcallfurnishings.com/guides/wall-shelf-mounting-load-guide",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpc": false,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": [
+          "_ga_HP5ZX5CRZ7",
+          "_ga"
+        ],
+        "localStorage": {}
+      },
+      "controls": {
+        "accept": null,
+        "reject": null,
+        "cookieSettings": false
+      }
+    },
+    {
+      "label": "live-EEA-like-before-only",
+      "url": "https://lastcallfurnishings.com/guides/wall-shelf-mounting-load-guide",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "gpc": false,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": [
+          "_ga_HP5ZX5CRZ7",
+          "_ga"
+        ],
+        "localStorage": {}
+      },
+      "controls": {
+        "accept": null,
+        "reject": null,
+        "cookieSettings": false
+      }
+    },
+    {
+      "label": "live-US-GPC-header-before-only",
+      "url": "https://lastcallfurnishings.com/guides/wall-shelf-mounting-load-guide",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpc": true,
+      "note": "Real geo-IP cannot be simulated; locale/timezone only. Sec-GPC header set when gpc=true; local build also relies on navigator.globalPrivacyControl / meta injection when middleware runs.",
+      "before": {
+        "trackingRequests": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": [
+          "_ga_HP5ZX5CRZ7",
+          "_ga"
+        ],
+        "localStorage": {}
+      },
+      "controls": {
+        "accept": null,
+        "reject": null,
+        "cookieSettings": false
+      }
+    }
+  ],
+  "axe": [
+    {
+      "name": "home",
+      "url": "http://127.0.0.1:8765/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 29
+        }
+      ],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "name": "mounting-guide",
+      "url": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "name": "privacy",
+      "url": "http://127.0.0.1:8765/privacy.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 0
+    }
+  ],
+  "legalPages": {
+    "local": [
+      {
+        "url": "http://127.0.0.1:8765/privacy.html",
+        "status": 200,
+        "title": "Privacy Policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/terms.html",
+        "status": 200,
+        "title": "Terms of Use and Sale | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/disclaimer.html",
+        "status": 200,
+        "title": "Disclaimer | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/image-policy/",
+        "status": 200,
+        "title": "Image policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/editorial/",
+        "status": 200,
+        "title": "Editorial policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/contact/",
+        "status": 200,
+        "title": "Contact Us | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/returns.html",
+        "status": 200,
+        "title": "Returns & Refunds | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "http://127.0.0.1:8765/shipping.html",
+        "status": 200,
+        "title": "Shipping & Freight | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      }
+    ],
+    "live": [
+      {
+        "url": "https://lastcallfurnishings.com/privacy",
+        "status": 200,
+        "title": "Privacy Policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/terms",
+        "status": 200,
+        "title": "Terms of Use | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/disclaimer",
+        "status": 200,
+        "title": "Disclaimer | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/image-policy/",
+        "status": 200,
+        "title": "Image policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/editorial/",
+        "status": 200,
+        "title": "Editorial Policy | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/contact/",
+        "status": 200,
+        "title": "Contact Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/returns",
+        "status": 200,
+        "title": "Furniture Returns: Read the Retailer's Rules | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      },
+      {
+        "url": "https://lastcallfurnishings.com/shipping",
+        "status": 200,
+        "title": "Furniture Delivery Planning | Last Call Furnishings",
+        "hasOperatorContactSignal": true
+      }
+    ]
+  },
+  "links": {
+    "local": [
+      {
+        "page": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide.html",
+        "status": 200,
+        "broken": [
+          {
+            "u": "http://127.0.0.1:8765/hubs/black-friday-cyber-monday",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/christmas-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/hanukkah-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shop",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/about",
+            "status": 404
+          },
+          {
+            "u": "https://www.congress.gov/bill/117th-congress/house-bill/1314",
+            "status": 403
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-safety-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/bf-modular-floating-wall-shelf",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/bf-three-tier-wall-shelf",
+            "status": 404
+          },
+          {
+            "u": "https://consumer.ftc.gov/articles/online-shopping",
+            "status": 403
+          },
+          {
+            "u": "http://127.0.0.1:8765/disclaimer",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/tv-stand-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/pendant-light-height-hardwired-fixture-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/reserved",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/accent-chair-loveseat-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-freight-delivery",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/boucle-furniture-care",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/buying-furniture-online-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/terms",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/privacy",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shipping",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/returns",
+            "status": 404
+          }
+        ]
+      },
+      {
+        "page": "http://127.0.0.1:8765/guides/tv-stand-size-guide.html",
+        "status": 200,
+        "broken": [
+          {
+            "u": "http://127.0.0.1:8765/hubs/black-friday-cyber-monday",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/christmas-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/hanukkah-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shop",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/about",
+            "status": 404
+          },
+          {
+            "u": "https://www.congress.gov/bill/117th-congress/house-bill/1314",
+            "status": 403
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-safety-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shipping",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-freight-delivery",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/buying-furniture-online-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/returns",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/rattan-tv-stand",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/acacia-media-cabinet",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/black-accent-cabinet",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/arch-storage-cabinet",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/tufted-loveseat",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shop#tvstands",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/coffee-table-side-table-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/accent-chair-loveseat-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/dining-table-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/furniture-returns-what-to-expect",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/how-we-curate-clearance-furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/reserved",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/boucle-furniture-care",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/terms",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/privacy",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/disclaimer",
+            "status": 404
+          }
+        ]
+      },
+      {
+        "page": "http://127.0.0.1:8765/guides/pendant-light-height-hardwired-fixture-guide.html",
+        "status": 200,
+        "broken": [
+          {
+            "u": "http://127.0.0.1:8765/hubs/black-friday-cyber-monday",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/christmas-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/hanukkah-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shop",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/about",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/counter-stool-height-guide",
+            "status": 404
+          },
+          {
+            "u": "https://consumer.ftc.gov/articles/shopping-light-bulbs",
+            "status": 403
+          },
+          {
+            "u": "http://127.0.0.1:8765/bf-rattan-pendant-light",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hk-glass-cone-pendant-light",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/bf-seagrass-flush-mount-light",
+            "status": 404
+          },
+          {
+            "u": "https://consumer.ftc.gov/articles/online-shopping",
+            "status": 403
+          },
+          {
+            "u": "http://127.0.0.1:8765/returns",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/furniture-returns-what-to-expect",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/buying-furniture-online-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/dining-table-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/black-friday",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hanukkah",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/how-we-curate-clearance-furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/wall-shelf-mounting-load-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/coffee-table-side-table-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shipping",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/reserved",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/accent-chair-loveseat-size-guide",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-freight-delivery",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/bedroom-furniture-safety-checklist",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/guides/boucle-furniture-care",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/terms",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/privacy",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/disclaimer",
+            "status": 404
+          }
+        ]
+      },
+      {
+        "page": "http://127.0.0.1:8765/privacy.html",
+        "status": 200,
+        "broken": [
+          {
+            "u": "http://127.0.0.1:8765/hubs/black-friday-cyber-monday",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/christmas-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/hanukkah-gifts",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/hubs/furniture",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shop",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/about",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/terms",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/disclaimer",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/privacy",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/shipping",
+            "status": 404
+          },
+          {
+            "u": "http://127.0.0.1:8765/returns",
+            "status": 404
+          }
+        ]
+      }
+    ]
+  }
+}

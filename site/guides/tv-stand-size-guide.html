@@ -110,14 +110,8 @@
 <meta name="twitter:title" content="What Size TV Stand Do I Need? Width and Height Calculator">
 <meta name="twitter:description" content="Match a TV stand to your TV: widths for 43 to 85 inch sets, a calculator for overhang and screen center height, weight limits, and anchoring.">
 <meta name="twitter:image" content="https://lastcallfurnishings.com/img/rattan-tv-stand.jpg">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HP5ZX5CRZ7"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-HP5ZX5CRZ7');
-</script>
+<script src="/legal-holds.js"></script>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <header>
@@ -142,6 +136,10 @@
 <main class="page">
   <p class="fine"><a href="/guides/">Guides</a> / TV stand size</p>
   <h1>What size TV stand do I need?</h1>
+  <aside class="legal-hold-notice" role="note" aria-label="Content hold notice">
+    <p><strong>Content hold (reversible).</strong> Numeric TV/stand load comparisons and mounting-capacity advice on this page are withheld or narrowed under <code>LEGAL_HOLD_MOUNTING_LOAD</code>. Use the TV and stand manufacturers' rated instructions, CPSC tip-over guidance, and a qualified installer for wall mounts or heavy sets. Prior copy: <code>_legal_hold/mounting-load-guide/tv-stand-size-guide.html.bak</code>.</p>
+  </aside>
+
   <p>TV sizes are sold by the diagonal, but a stand has to fit the TV's width, its feet, its weight, and the height your eyes land at from the sofa. This guide turns the diagonal into real inches, gives you a quick calculator, and shows how a tall console and a low cabinet change where the screen ends up.</p>
 
   <h2>1. Screen width and height by TV size</h2>
@@ -179,37 +177,36 @@
     <label>Stand top height (inches) <input id="sh" type="number" min="5" max="60" value="31.5" inputmode="decimal"></label>
     <label>TV foot or pedestal height (inches) <input id="fh" type="number" min="0" max="15" value="3" inputmode="decimal"></label>
     <label>Optional: TV foot span, outside edge to outside edge (inches) <input id="fs" type="number" min="0" max="120" inputmode="decimal"></label>
-    <label>Optional: TV weight (lb) <input id="tw" type="number" min="0" max="300" inputmode="decimal"></label>
-    <label>Optional: stand weight limit (lb) <input id="wl" type="number" min="0" max="500" inputmode="decimal"></label>
+    <!-- LEGAL_HOLD_MOUNTING_LOAD: numeric TV/stand weight comparison inputs withheld -->
     <output id="out" aria-live="polite"></output>
   </div>
   <script>
   (function(){
-    var ids=["d","sw","sh","fh","fs","tw","wl"],f=function(i){var v=parseFloat(document.getElementById(i).value);return isNaN(v)?null:v};
+    var ids=["d","sw","sh","fh","fs"],f=function(i){var el=document.getElementById(i); if(!el) return null; var v=parseFloat(el.value);return isNaN(v)?null:v};
     function run(){
-      var d=f("d"),sw=f("sw"),sh=f("sh"),fh=f("fh")||0,fs=f("fs"),tw=f("tw"),wl=f("wl"),o=[];
+      var d=f("d"),sw=f("sw"),sh=f("sh"),fh=f("fh")||0,fs=f("fs"),o=[];
       if(!d){document.getElementById("out").textContent="Enter a TV size.";return}
       var k=Math.sqrt(337),w=d*16/k,h=d*9/k;
       o.push("Screen about "+w.toFixed(1)+"\" wide and "+h.toFixed(1)+"\" tall (bezel not included).");
-      if(sw){var m=sw-w;o.push(m>=0?"Stand is "+m.toFixed(1)+"\" wider than the screen ("+(m/2).toFixed(1)+"\" each side).":"Screen overhangs the stand by about "+(-m/2).toFixed(1)+"\" each side. Only OK if the feet sit well inside the top and the TV maker allows it.")}
-      if(sw&&fs){o.push(fs<=sw-2?"Foot span fits with "+((sw-fs)/2).toFixed(1)+"\" margin each side.":"Feet would sit at or past the stand edge. Choose a wider stand or a TV with center feet.")}
+      if(sw){var m=sw-w;o.push(m>=0?"Stand is "+m.toFixed(1)+"\" wider than the screen ("+(m/2).toFixed(1)+"\" each side).":"Screen overhangs the stand by about "+(-m/2).toFixed(1)+"\" each side. Check the TV maker's foot placement rules.")}
+      if(sw&&fs){o.push(fs<=sw-2?"Foot span measurement is "+((sw-fs)/2).toFixed(1)+"\" inside each stand edge (planning only).":"Feet may sit at or past the stand edge. Compare with the TV and stand manufacturers' instructions.")}
       if(sh!==null){o.push("Screen center about "+(sh+fh+h/2).toFixed(1)+"\" from the floor. Compare with your seated eye height.")}
-      if(tw&&wl){o.push(tw<=wl?"TV weight is within the stand's stated limit.":"TV is heavier than the stand's stated limit. Do not use this pairing.")}
-      o.push("Anchor the TV and the stand. See the safety section below.");
+      o.push("Weight and mount ratings: follow the TV and stand manufacturers' rated instructions only. Numeric load comparisons are withheld on this page.");
+      o.push("Tip-over: follow CPSC Anchor It! / STURDY Act guidance and use a qualified installer for wall mounts or heavy sets.");
       document.getElementById("out").textContent=o.join("\n");
     }
-    ids.forEach(function(i){document.getElementById(i).addEventListener("input",run)});run();
+    ids.forEach(function(i){var e=document.getElementById(i); if(e){e.addEventListener("input",run); e.addEventListener("change",run);}});run();
   })();
   </script>
 
   <h2>4. Weight limits and TV size ratings</h2>
-  <p>Check two numbers on the stand listing: the largest TV size it is designed for and its weight limit. Then check the TV's weight <em>with</em> its stand or feet on the spec sheet. If a listing does not state a weight limit, ask the seller before you order a heavy set; do not guess. Doors and drawers also need clearance under the TV feet and cords.</p>
+  <p>Use only the largest TV size and weight ratings published by the <strong>stand manufacturer</strong> and the weight/mount specs on the <strong>TV manufacturer</strong> sheet (including the TV feet or pedestal). If either rating is missing or unclear, do not guess a capacity—contact the seller or a qualified installer. Doors and drawers also need clearance under the TV feet and cords. This site does not certify a TV/stand pairing.</p>
 
   <h2>5. Depth, cords, and devices</h2>
   <p>Shallow consoles around 15 to 16 inches deep fit tighter rooms but leave less room behind the feet; measure the TV's foot depth too. Plan where the power strip, streaming box, and soundbar go, and whether the cabinet has an open slot or cord access for remotes to reach devices through closed doors.</p>
 
   <h2>6. Anchor the TV and the stand</h2>
-  <p>TV tip-overs are a known child injury hazard. The U.S. Consumer Product Safety Commission's <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov" rel="noopener noreferrer" target="_blank">Anchor It!</a> campaign says TVs should go only on furniture designed to hold a TV, should be anchored even when not wall mounted, and that tempting items like remotes and toys should stay off the top of the TV and furniture. CPSC also recommends securing the TV to the stand and the stand to the wall; if a rental or wall type prevents wall anchoring, use a low, sturdy base with the TV pushed as far back as possible (<a href="https://onsafety.cpsc.gov/blog/2014/09/25/anchor-it-and-protect-a-child/" rel="noopener noreferrer" target="_blank">CPSC OnSafety</a>). Most flat screens have threaded holes on the back for a TV anti-tip strap (<a href="https://www.anchorit.gov/how-to-anchor/what-youll-need/" rel="noopener noreferrer" target="_blank">AnchorIt.gov: what you'll need</a>). More anchoring habits: our <a href="/guides/bedroom-furniture-safety-checklist">furniture safety checklist</a>.</p>
+  <p>TV and furniture tip-overs can cause serious injury. Follow the U.S. Consumer Product Safety Commission's <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov" rel="noopener noreferrer" target="_blank">Anchor It!</a> campaign and the federal <a href="https://www.congress.gov/bill/117th-congress/house-bill/1314" rel="noopener noreferrer" target="_blank">STURDY Act</a> clothing-storage tip-over safety framework administered through CPSC: place TVs only on furniture designed for them; secure the TV to the stand or wall and the stand to the wall using the manufacturers' rated hardware and instructions; keep remotes and toys off tops that invite climbing. If a rental or wall type blocks wall anchoring, CPSC describes using a low, sturdy base with the TV pushed as far back as possible (<a href="https://onsafety.cpsc.gov/blog/2014/09/25/anchor-it-and-protect-a-child/" rel="noopener noreferrer" target="_blank">CPSC OnSafety</a>). For wall-mounted TVs or heavy sets, use a <strong>qualified installer</strong> and the mount manufacturer's rated instructions—do not rely on third-party load tables. More freestanding habits: our <a href="/guides/bedroom-furniture-safety-checklist">furniture safety checklist</a>.</p>
 
   <h2>7. Delivery and assembly</h2>
   <p>Media consoles usually arrive boxed by parcel or freight carrier to your door or curb, and you carry the cartons in and assemble. Measure stairs and doorways for the carton, and set aside an afternoon for assembly. Details: <a href="/shipping">shipping</a>, <a href="/guides/bedroom-furniture-freight-delivery">freight delivery guide</a>, and <a href="/guides/buying-furniture-online-checklist">buying furniture online checklist</a>. If we cannot fulfill an order, you get a full refund; see <a href="/returns">returns</a>.</p>
@@ -219,17 +216,17 @@
     <li>Screen width and height worked out from the diagonal</li>
     <li>TV foot span sits fully on the stand top with margin</li>
     <li>Screen center height compared with your seated eye height</li>
-    <li>TV weight under the stand's stated limit</li>
+    <li>TV and stand manufacturer weight/size ratings verified on current docs</li>
     <li>Depth, cords, and devices planned</li>
-    <li>Anti-tip strap for the TV and wall anchor for the stand ready</li>
+    <li>Manufacturer anti-tip / wall-anchor hardware and a plan to follow those instructions (qualified installer for wall mounts)</li>
     <li>Doorways, stairs, and assembly time checked</li>
   </ul>
 
   <div class="cta-soft">
     <p><strong>Two live clearance media pieces</strong>, one tall and one low:</p>
     <ul>
-      <li><a href="/rattan-tv-stand">Rattan arched TV stand</a>: about 63"W × 15.7"D × 31.5"H, rated for TVs up to 65", 130 lb weight limit, anti tip hardware included, $449. A 65" screen leaves about 3" each side.</li>
-      <li><a href="/acacia-media-cabinet">Acacia media cabinet</a>: about 55"W × 16"D × 17.5"H, solid acacia, low profile for a lower screen center, $989. A 55" screen leaves about 3.5" each side; for a 65" set, check the foot span first. The listing does not state a weight limit, so <a href="/contact/">ask us</a> before pairing a heavy TV.</li>
+      <li><a href="/rattan-tv-stand">Rattan arched TV stand</a>: about 63"W × 15.7"D × 31.5"H; see the product page and carton for the manufacturer's TV-size and weight ratings and anti-tip hardware; $449. Compare screen/foot span to the stand top using the calculator above.</li>
+      <li><a href="/acacia-media-cabinet">Acacia media cabinet</a>: about 55"W × 16"D × 17.5"H, solid acacia, low profile for a lower screen center, $989. Verify foot span and any manufacturer weight rating on the listing/carton before pairing a TV; <a href="/contact/">ask us</a> if ratings are missing.</li>
     </ul>
     <p>Related living room storage: <a href="/black-accent-cabinet">black sculpted door cabinet</a> · <a href="/arch-storage-cabinet">arched oak storage cabinet</a> · <a href="/tufted-loveseat">tufted loveseat</a>.</p>
     <p><a class="btn" href="/shop#tvstands">Shop TV stands</a></p>
@@ -239,17 +236,18 @@
     <h2>Quick answers</h2>
     <dl>
       <dt>What size TV stand do I need for a 65 inch TV?</dt>
-      <dd>A 65" 16:9 screen is about 56.7" wide and 31.9" tall before the bezel. Pick a stand wider than the TV's overall width, and at minimum wider than its foot span, with a weight limit above the TV's weight. Use the <a href="#calculator">calculator</a> above.</dd>
+      <dd>A 65" 16:9 screen is about 56.7" wide and 31.9" tall before the bezel. Pick a stand wider than the TV's overall width, and at minimum wider than its foot span, and confirm the stand and TV manufacturers' weight and size ratings. Use the <a href="#calculator">size calculator</a> above for width/height planning only.</dd>
       <dt>How tall should a TV stand be?</dt>
       <dd>Screen center ≈ stand height + foot height + half the screen height. Compare that with your seated eye height measured on your own sofa. Low stands suit larger TVs; taller consoles put the screen higher.</dd>
       <dt>Do I need to anchor a TV and TV stand?</dt>
-      <dd>Yes. CPSC recommends TVs only on furniture designed for them, the TV anchored to the stand or wall, and the stand anchored to the wall. Without a wall anchor, use a low, sturdy base with the TV pushed far back. See <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov" rel="noopener noreferrer" target="_blank">Anchor It!</a></dd>
+      <dd>Yes. Follow CPSC Anchor It! and STURDY Act tip-over guidance: TVs only on furniture designed for them; secure the TV and stand with the manufacturers' rated hardware; use a qualified installer for wall mounts. See <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov" rel="noopener noreferrer" target="_blank">Anchor It!</a></dd>
     </dl>
   </section>
 
   <h2>Sources</h2>
   <ul>
     <li>U.S. Consumer Product Safety Commission, <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov" rel="noopener noreferrer" target="_blank">AnchorIt.gov tip-over education</a></li>
+    <li>U.S. Congress, <a href="https://www.congress.gov/bill/117th-congress/house-bill/1314" rel="noopener noreferrer" target="_blank">STURDY Act (H.R.1314, 117th Congress)</a></li>
     <li>U.S. Consumer Product Safety Commission OnSafety, <a href="https://onsafety.cpsc.gov/blog/2014/09/25/anchor-it-and-protect-a-child/" rel="noopener noreferrer" target="_blank">Anchor It and Protect a Child</a></li>
     <li>AnchorIt.gov, <a href="https://www.anchorit.gov/how-to-anchor/what-youll-need/" rel="noopener noreferrer" target="_blank">What you'll need (TV anti-tip kits)</a></li>
     <li>Screen dimensions computed from the 16:9 aspect ratio (width = diagonal × 16/√337, height = diagonal × 9/√337).</li>
@@ -278,6 +276,5 @@
   <p>Email <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>. If we cannot fulfill your order, we refund you in full.</p>
 </footer>
 <script src="/checkout.js"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f1d7c761cb7543a5a2db3cdfc79de549"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
